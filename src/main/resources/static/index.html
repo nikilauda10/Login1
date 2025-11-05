@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+</head>
+<body>
+<header>
+    <h1>Inicio de sesion</h1>
+</header>
+<main>
+    <form action="http://localhost:8080/login" method="POST" id="formLogin">
+        <label for="correo">
+            Correo:
+        </label>
+        <input type="email" name="correo" id="correo">
+        <label for="password">
+            Password:
+        </label>
+        <input type="password" name="password" id="password">
+        <button type="submit">Enviar</button>
+    </form>
+
+
+    <p id="msg"></p>
+
+
+    <script src="/static/app.js"></script>
+</main>
+
+</body>
+</html>
